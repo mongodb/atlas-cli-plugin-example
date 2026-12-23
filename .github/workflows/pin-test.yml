@@ -1,0 +1,11 @@
+name: SHA pin test
+on: pull_request
+permissions: {}
+jobs:
+  nested-tag:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: mongodb/apix-action/token@5b66184ccae0e0eb9b83d020c64ca2383a594f67
+        with:
+          app-id: "0"
+          private-key: dummy
